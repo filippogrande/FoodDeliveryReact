@@ -1,0 +1,13 @@
+<plist version="1.0">
+<dict>
+    <!-- Chiave API di Google Maps -->
+    <key>GMSApiKey</key>
+    <string>AIzaSyAnlccKHTgjTY77_EESUcBOcn4Jz-5bHmQ</string>
+
+    <!-- Autorizzazioni per l'accesso alla posizione -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Questa applicazione utilizza la tua posizione per mostrare la mappa.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Questa applicazione utilizza la tua posizione per mostrare la mappa.</string>
+</dict>
+</plist>
